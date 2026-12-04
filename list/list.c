@@ -204,9 +204,12 @@ void destroy(t_ordered_list **list) {
 }
 
 void print_list(t_ordered_list *list) {
-    printf("[  ");
+    printf("[");
     for (int i = 0; i < list->n; i++) {
-        printf("%d  ", list->items[i]);
+        printf("%d", list->items[i]);
+        if (i != list->n - 1) {
+            printf(", ");
+        }
     }
     printf("]\n");
 }
